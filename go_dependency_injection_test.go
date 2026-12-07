@@ -125,3 +125,8 @@ func TestManualDependencyInjection(t *testing.T) {
 		t.Fatalf("expected 1 audit entry, got %d", len(audit.entries))
 	}
 }
+
+// Provider & Injector
+// Pergi ke file simple.go dalam folder simple
+// Disana akan ada penjelasan lengkap tentang Provider dan Injector
+// Disini akan langsung mengskip materi sampai ke bagaimana implementasi dari Provider dan Injector
