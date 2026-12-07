@@ -1,0 +1,12 @@
+Dependency Injection:
+Dalam pembuatan perangkat lunak, Dependency injection merupakan sebuah teknik dimana sebuah object menerima object lain yang dibutuhkan (dependencies) ketika pembuatan object itu sendiri 
+Biasanya object yang menerima dependencies disebut client, proses mengirim dependencies ke object tersebut biasa dibilang inject 
+Dependency Injection sebenarnya sudah sering sekali kita lakukan, misal membuat object controller yang membutuhkan dependencies object service, atau membuat object service yang membutuhkan dependencies object repository
+
+Function Sebagai Constructor:
+Dalam bahasa pemrograman berorientasi object, ada istilah yang bernama constructor, yaitu sebuah function yang digunakan ketika sebuah object dibuat 
+Di Go lang, biasanya kita juga membuat sebuah function untuk membuat object, dan ini mirip seperti constructor tugasnya,yaitu membuat object baru 
+Biasanya kita akan membuat object dengan memanggil function Constructor tersebut,lalu mengirimkan dependencies yang dibutuhkan pada function Constructor tersebut 
+Cara seperti ini mudah dilakukan ketika kode porgram aplikasi tidak terlalu besar 
+Namun saat kode program aplikasi kita semakin besar, akan semakin sulit melakukan hal ini, terutama kita harus tahu urutan object mana yang harus dibuat terlebih dahulu 
+Oleh karena ini, proses Dependency Injection Sebenarnya bisa kita permudah dengan memanfaatkan library 
